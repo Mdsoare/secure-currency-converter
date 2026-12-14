@@ -71,7 +71,7 @@ jobs:
           fi
 
       - name: Upload do Relatório Nuclei SARIF
-        uses: github/codeql-action/upload-sarif@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c
         if: always()
         with:
           sarif_file: nuclei.sarif
